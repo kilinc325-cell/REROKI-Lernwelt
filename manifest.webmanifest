@@ -1,16 +1,1 @@
-{
-  "name": "RERO – Du bist ein Genie!",
-  "short_name": "RERO",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#eef5ff",
-  "theme_color": "#245eb0",
-  "icons": [
-    {
-      "src": "icon.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
-}
+{"name":"RERO – Du bist ein Genie!","short_name":"RERO","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#f2f6fd","theme_color":"#214b86","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
