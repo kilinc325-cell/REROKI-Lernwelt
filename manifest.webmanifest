@@ -1,6 +1,6 @@
 {
-  "name": "RERO der Fuchs",
-  "short_name": "RERO der Fuchs",
+  "name": "RERO – Du bist ein Genie!",
+  "short_name": "RERO",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
