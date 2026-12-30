@@ -1,0 +1,23 @@
+{
+  "version": "4.1",
+  "runtime": "Node VM with simulated DOM; not browser-based",
+  "existingProfileProgress": "preserved",
+  "practiceRound": "passed",
+  "exam": "passed",
+  "mix": "passed",
+  "localizedScreens": 30,
+  "legacyPinMigration": "passed",
+  "profileEditAndPersistence": "passed",
+  "positions": [
+    2,
+    0,
+    1,
+    3,
+    1,
+    2,
+    3,
+    0,
+    2,
+    1
+  ]
+}
